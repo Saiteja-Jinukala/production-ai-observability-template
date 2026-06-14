@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: ai-agent-api
+    env: docker
+    plan: free
+    dockerfilePath: deployment/dockerfile
+    envVars:
+      - key: LANGSMITH_TRACING
+        value: "true"
+      - key: LANGSMITH_PROJECT
+        value: "ai-observability-production"
